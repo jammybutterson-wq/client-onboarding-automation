@@ -9,10 +9,9 @@ if os.path.exists(DB_PATH):
 # 2. Connect to DB_PATH and create a cursor
 connection = sqlite3.connect(DB_PATH)
 cursor = connection.cursor()
-print("Database reset")
 
 # 3. Turn foreign keys on
-cursor.execute("PRAGMA foreign_keys = ON");
+cursor.execute("PRAGMA foreign_keys = ON")
 # 4. Open sql/schema.sql, read it, run it with executescript()
 
 with open ("sql/schema.sql") as f:
@@ -21,3 +20,9 @@ with open ("sql/schema.sql") as f:
 # 5. Same for sql/seed.sql
 with open ("sql/seed.sql") as f:
     cursor.executescript(f.read())
+
+
+print("Database reset")
+
+
+connection.close()
