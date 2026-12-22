@@ -18,3 +18,12 @@ VALUES (5, 2, 'Photo ID', 'Awaiting-Review'),
        (6, 2, 'Proof of Income', 'Awaiting-Review'),
        (7, 2, 'Proof of Address', 'Awaiting-Review'),
        (8, 2, 'Application Form', 'Awaiting-Review');
+
+INSERT INTO applications (application_id, customer_id, application_type)
+VALUES (3, 1, 'Credit Card');
+
+INSERT INTO application_requirements (requirement_id, application_id, requirement, status, reason)
+VALUES (9, 3, 'Photo ID', 'Valid', NULL),
+       (10, 3, 'Proof of Income', 'Invalid', 'the document is expired'),
+       (11, 3, 'Proof of Address', 'Valid', NULL),
+       (12, 3, 'Application Form', 'Valid', NULL);

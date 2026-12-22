@@ -86,4 +86,5 @@ def submit_application(application_id):
     connection.close()
 submit_application(1)
 submit_application(2)
+submit_application(3)
 submit_application(99)
