@@ -3,7 +3,7 @@ import sqlite3
 # 1. Connect to the database
 connection = sqlite3.connect("onboarding.db")
 cursor = connection.cursor()
-application_id = 1
+application_id = 2
 
 # 2. Retrieve missing or invalid requirements
 cursor.execute("""
@@ -64,24 +64,22 @@ WHERE application_id = ?
 application_status = cursor.fetchone()
 
 if application_status[0] == 'draft' and summary[3] == 'Ready':
-     cursor.execute("""UPDATE applications
-    set status = 'awaiting-employee-review',
+    cursor.execute("""
+    UPDATE applications
+    SET status = 'awaiting-employee-review',
     status_changed_at = CURRENT_TIMESTAMP
-    where application_id = ? AND
-    status = 'draft')""", (application_id,))
+    WHERE application_id = ? AND
+    status = 'draft'
+    """, (application_id,))
     if cursor.rowcount == 1:
-        print("Submission Allowed")
-    
-else:
-    print("Submission blocked")
- 
-   
-    print ("Application submitted successfully")
-else:
-    print ("Submission failed")
 
-# 5. Close the database connection
+        connection.commit()
+        print("Success!")
+    else:
+        print ("Failed")
+
+
+else:
+    print ("Blocked")
 
 connection.close()
-
-
