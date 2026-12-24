@@ -27,3 +27,18 @@ VALUES (9, 3, 'Photo ID', 'Valid', NULL),
        (10, 3, 'Proof of Income', 'Invalid', 'the document is expired'),
        (11, 3, 'Proof of Address', 'Valid', NULL),
        (12, 3, 'Application Form', 'Valid', NULL);
+
+
+INSERT INTO applications (application_id, customer_id, application_type, status_changed_at)
+VALUES (4, 1, 'Current Account', datetime('now', '-4 days'));
+
+
+INSERT INTO applications (application_id, customer_id, application_type, reminder_count, last_reminder_at)
+VALUES (5, 1, 'Savings Account', 1, datetime('now', '-6 days'));
+
+INSERT INTO applications (application_id, customer_id, application_type, reminder_count, last_reminder_at)
+VALUES (6, 1, 'Savings Account', 2, datetime('now', '-8 days'));
+
+INSERT INTO applications (application_id, customer_id, application_type, reminder_count, last_reminder_at)
+VALUES (7, 1, 'Savings Account', 3, datetime('now', '-8 days'));
+
