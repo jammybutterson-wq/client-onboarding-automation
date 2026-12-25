@@ -84,7 +84,10 @@ def submit_application(application_id):
 
     # 5. Close the database connection
     connection.close()
-submit_application(1)
-submit_application(2)
-submit_application(3)
-submit_application(99)
+
+
+if __name__ == "__main__":
+    submit_application(1)
+    submit_application(2)
+    submit_application(3)
+    submit_application(99)

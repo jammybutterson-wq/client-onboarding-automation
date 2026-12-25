@@ -63,5 +63,5 @@ def send_reminders():
     connection.close()
 
 
-
-send_reminders()
+if __name__ == "__main__":
+    send_reminders()

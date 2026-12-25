@@ -34,7 +34,8 @@ def change_status(application_id, new_status, role):
         
     connection.close()
 
-change_status(2, "approved", "employee")
-change_status(2, "awaiting-manager-approval", "employee") 
-change_status(2, "approved", "manager")
-change_status(99, "approved", "manager") 
+if __name__ == "__main__":
+    change_status(2, "approved", "employee")
+    change_status(2, "awaiting-manager-approval", "employee") 
+    change_status(2, "approved", "manager")
+    change_status(99, "approved", "manager") 
