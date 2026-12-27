@@ -39,4 +39,3 @@ CREATE TABLE application_requirements (
     UNIQUE (application_id, requirement)
 );
 
-SELECT * FROM
