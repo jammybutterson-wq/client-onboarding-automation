@@ -22,7 +22,7 @@ def submit_application(application_id):
             print(f"{issue[1]}: Please upload {issue[0]}")
 
         elif issue[1] == 'Invalid':
-            print(f"{issue[1]}: {issue[0]} was rejected because of {issue[2]}. Please upload a valid {issue[0]}")
+            print(f"{issue[1]}: {issue[0]} was rejected because {issue[2]}. Please upload a valid {issue[0]}")
 
 
     cursor.execute("""
