@@ -34,7 +34,7 @@ def get_status(application_id):
  #4.Print the status (friendly text if you made the dictionary)
      #  and how many days it's been in it
        
-    print (f"{STATUS_MESSAGES[row[1]]},in this status for {row [2]} days")
+    print (f"{STATUS_MESSAGES[row[1]]}, in this status for {row [2]} days")
 
 
     # 5. SELECT requirements that are Missing or Invalid
@@ -58,7 +58,7 @@ def get_status(application_id):
             if issue[1] == 'Missing':
                  print(f"{issue[1]}: Please upload {issue[0]}" )
             else:
-                print(f"{issue[1]}: {issue[0]} was rejected because of {issue[2]}. Please upload a valid {issue[0]}")
+                print(f"{issue[1]}: {issue[0]} was rejected because {issue[2]}. Please upload a valid {issue[0]}")
 
 
 
