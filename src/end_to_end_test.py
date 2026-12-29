@@ -24,7 +24,8 @@ submit_application(1)
 print ("Step 5:Employee sends it back to the customer (awaiting-customer-action)")
 change_status(1,'awaiting-customer-action','employee')
 # 6. Customer responds (awaiting-employee-review)
-print ("Step 6: Customer responds (awaiting-employee-review)")
+print ("Step 6: Customer responds (awaiting-employee-review)" \
+"")
 change_status(1,'awaiting-employee-review','customer')
 # 7. Employee passes it to manager
 print("Step 7:Employee passes it to manager")
